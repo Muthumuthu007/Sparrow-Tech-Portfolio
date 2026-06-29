@@ -7,6 +7,9 @@ export default defineConfig({
   output: 'server',
   adapter: vercel(),
   integrations: [tailwind()],
+  devToolbar: {
+    enabled: false
+  },
   build: {
     rollupOptions: {
       external: ['nodemailer']

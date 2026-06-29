@@ -4,11 +4,19 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#111827',
-        secondary: '#374151'
+        primary: '#090d16',
+        secondary: '#151c2c',
+        darkLight: '#1f293d',
+        accentViolet: '#8b5cf6',
+        accentCyan: '#06b6d4',
+        accentEmerald: '#10b981',
+        brandText: '#f8fafc'
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif']
+      },
+      animation: {
+        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
       }
     }
   },
